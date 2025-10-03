@@ -1,0 +1,268 @@
+body{
+    width: 1280px;
+    margin: 0 auto;
+
+}
+/* navbar  */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-logo{
+    padding-top: 16px;
+}
+.logo{
+height: 83px;
+width: 136px;
+}
+
+.nav-search-input{
+    padding-left: 10px;
+    width: 500px;
+    height: 43px;
+}
+.nav-button{
+    display: flex;
+    gap: 20px;
+    
+}
+.nav-btn-1{
+    width: 141px;
+    height: 48px;
+    color: black;
+    background-color: #aaa4a4;
+    font-weight: bold;
+    border: none;
+}
+.nav-btn-2{
+    width: 133px;
+    height: 48px;
+    color: black;
+    background-color: green;
+    font-weight: bold;
+    border: none;
+}
+.nav-item{
+    background-color: #baafaf;
+    display: flex;
+    justify-content: space-between;
+    height: 64px;
+    width: auto;
+    margin-top: 10px;
+}
+.nav-item-1{
+    display: flex;
+    background-color: greenyellow;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    width: 280px;
+    
+}
+.nav-list{
+    display: flex;
+    flex-direction: row;
+    gap: 56px;
+    list-style: none;
+    width: 523px;
+    height: 24px;
+}
+.nav-list a{
+    text-decoration: none;
+    color: black;
+}
+.nav-item-3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+    gap: 10px;
+    width: 72px;
+    height: 24px;
+
+}
+#cart-icon{
+    font-size: 26px;
+}
+#love-icon{
+    font-size: 26px;
+}
+/* navbar end  */
+/* hero  */
+.hero-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+ }                                  /* someting is missing here  */
+.hero-img{
+    height: auto;
+    width: 1400px;
+}
+/* hero end  */
+
+/* section-container  */
+.section-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sec-head{
+    font-family: poppins;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 30px;
+    text-decoration: underline solid green;
+    text-underline-offset: 15px;
+    
+    
+}
+.sec-head span{
+    color: green;
+}
+.sec-head-2{
+    color: blue;
+    gap: 4px;
+}
+.sec-head-btn{
+    border: none;
+}
+.sec-head-btn a{
+    text-decoration: none;
+}
+.section-list{
+    display: flex;
+    gap: 40px;
+}
+.section-item{
+
+}
+/* main-banner start  */
+.main-banner{
+    margin-top: 10px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: auto auto;
+    background: #d3d2d2;
+    padding: 25px;
+}
+.banner-01{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    justify-content: center;
+
+}
+.banner-botton{
+    display: flex;
+    
+    text-align: left;
+    gap: 20px;
+    /* width: 193px; */
+}
+.banner-btn-01{
+    display: flex;
+    justify-content: center;
+    width: 120px;
+}
+.banner-btn-02{
+    display: flex;
+    justify-content: center;
+    width: 120px;
+} 
+.fa-apple{
+    font-size: 25px;
+    padding: 10px;
+}
+.fa-google-play{
+    font-size: 20px;
+    padding: 10px;
+}
+.banner-02-img{
+    height: 500px;
+    width: 471px;
+}
+/* question-section  */
+.ques-section{
+    
+}
+.ques-header{
+    font-size: 30px;
+    text-align: center;
+}
+.ques-item{
+    text-align: center;
+    align-items: center;
+    
+}
+#ques{
+    width: 900px;
+    height: 60px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+/* footer-section here  */
+.footer-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+    height: 408px;
+    background-image: linear-gradient(to right,#F2BD1F,#EA2F59 ) ;
+}
+.foot-01{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    width: 300px;
+    color: white;
+}
+.foot-02{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+}
+.foot-02-ancor{
+    text-decoration: none;
+    color: white;
+}
+.foot-03{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+}
+.foot-04{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+}
+.foot-04-botton{
+    display: flex;
+    gap: 10px;
+}
+.foot-04-btn-01{
+    display: flex;
+    justify-content: center;
+    width: 120px;
+}
+.foot-04-btn-02{
+    display: flex;
+    justify-content: center;
+    width: 120px;
+} 
+.fa-apple{
+    font-size: 25px;
+    padding: 10px;
+}
+.fa-google-play{
+    font-size: 20px;
+    padding: 10px;
